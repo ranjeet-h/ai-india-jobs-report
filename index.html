@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI and India's service jobs</title>
+<meta name="claude:search" content="A visual research page that predicts how AI could remove five kinds of service jobs in India by 2027, 2028 and 2031, and how lost pay would spread to cities, villages, farms and industries. Animated charts, an AI release timeline, a capability projection and a scenario explorer.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* Indigo and madder: two old Indian dyes. Indigo marks what is measured, madder marks jobs lost and projections.
+   layout: one reading column, no boxes; each chart is a figure titled with its finding */
+:root{--bg:#fbfbf9;--surface:#fbfbf9;--ink:#1a1c2c;--mute:#5b5e70;--line:#e2e2e8;
+--c1:#3649a8;--c2:#b23a30;--c3:#6a80d8;--c4:#c6ccea;--c5:#e5a9a0;--grey:#d2d2da;
+--serif:"Source Serif 4",Georgia,serif;--ui:"Source Sans 3",system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#13141f;--surface:#13141f;--ink:#ecebe6;--mute:#a6a8bc;--line:#2b2d40;--c1:#7d8be6;--c2:#d9604f;--c3:#5a66a8;--c4:#4c579c;--c5:#8f4c46;--grey:#4a4e68;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#13141f;--surface:#13141f;--ink:#ecebe6;--mute:#a6a8bc;--line:#2b2d40;--c1:#7d8be6;--c2:#d9604f;--c3:#5a66a8;--c4:#4c579c;--c5:#8f4c46;--grey:#4a4e68;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.62 var(--serif)}
+.wrap{max-width:44rem;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;text-wrap:balance;margin:0}
+h1{font-size:2.15rem;line-height:1.08;letter-spacing:-.015em}
+h2{font-size:1.65rem;line-height:1.15;margin:0 0 14px}
+h3{font-size:1.2rem;line-height:1.3;margin:0 0 4px}
+p{margin:0 0 16px}
+a{color:var(--c1);text-decoration-thickness:1px;text-underline-offset:2px}
+header{padding:44px 0 0}
+.date{font:600 .9rem/1.4 var(--ui);color:var(--mute);margin:0 0 14px}
+.lede{font-size:1.3rem;line-height:1.5;margin:20px 0 0}
+.lede strong{color:var(--c2);font-weight:600}
+.toc{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:36px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font:600 .92rem var(--ui)}
+.toc a{color:var(--ink);text-decoration:none;padding:4px 0}
+section{margin-top:56px;padding-top:40px;border-top:1px solid var(--mute)}
+.fig{margin:40px 0 0}
+.sub{font:400 .95rem/1.45 var(--ui);color:var(--mute);margin:0 0 14px}
+.src{font:400 .85rem/1.5 var(--ui);color:var(--mute);margin:12px 0 0}
+details.src summary{font:600 .85rem var(--ui);color:var(--mute);padding:6px 0}
+details.src p{margin:4px 0 0}
+@media (min-width:640px){h1{font-size:3.4rem}h2{font-size:2.1rem}}
+.note{font:400 .95rem/1.5 var(--ui)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 18px;font:400 .88rem var(--ui);color:var(--mute);margin:8px 0 12px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+svg{display:block;width:100%;height:auto;overflow:visible;font-family:var(--ui)}
+svg text{fill:var(--ink);font-size:14.5px}
+svg .m{fill:var(--mute);font-size:13px}
+svg .b{font-weight:600}
+svg .halo{paint-order:stroke;stroke:var(--surface);stroke-width:4px;stroke-linejoin:round}
+.big,.stats{margin:18px 0 0;font-variant-numeric:tabular-nums}
+.stats{margin-bottom:18px}
+.big>div,.stats>div{display:grid;grid-template-columns:8.6rem 1fr;gap:14px;align-items:center;border-top:1px solid var(--line);padding:10px 0}
+.big b,.stats b{font:600 1.5rem/1.15 var(--serif)}
+.big div>span,.stats div>span{font:400 .95rem/1.35 var(--ui);color:var(--mute)}
+.big div:first-child b{color:var(--c2)}
+.years{margin-top:28px}
+.year{display:grid;grid-template-columns:5rem 1fr;gap:14px;border-top:1px solid var(--line);padding:18px 0 4px}
+.year b{font:600 1.45rem/1.3 var(--serif)}
+.year p{margin:0 0 10px}
+.labs{margin-top:24px;border-top:1px solid var(--line);font:400 .95rem/1.45 var(--ui)}
+.lab{display:grid;grid-template-columns:5.5rem 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--mute)}
+.lab b{display:block;color:var(--ink);font-weight:600}
+.job{border-top:1px solid var(--line);padding:22px 0 6px}
+.job .top{margin-bottom:10px}
+.job .top h3{margin:0 0 4px}
+.fig+p,.two+p,.pair+p{margin-top:28px}
+.job p{margin:0 0 8px;font:400 .97rem/1.5 var(--ui)}
+.seg{display:inline-flex;margin:0 18px 14px 0;border-bottom:1px solid var(--line)}
+.seg input{position:absolute;opacity:0}
+.seg label{padding:8px 14px;cursor:pointer;font:600 1rem var(--ui);color:var(--mute);border-bottom:3px solid transparent;margin-bottom:-1px}
+.seg input:checked+label{color:var(--ink);border-bottom-color:var(--ink)}
+.seg input:focus-visible+label{outline:2px solid var(--c1);outline-offset:-2px}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{font:400 .85rem var(--ui);color:var(--mute);padding:0;margin-bottom:6px}
+summary{cursor:pointer;color:var(--c1);font:600 .98rem var(--ui)}
+.sliders{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 24px;margin-top:12px;font:400 .9rem var(--ui)}
+.sliders input{width:100%;accent-color:var(--c1)}
+.callout{margin-top:32px;padding:18px 0;border-top:1px solid var(--mute);border-bottom:1px solid var(--mute)}
+.callout p{margin:0}
+ul{padding-left:20px}
+li{margin-bottom:8px}
+table{border-collapse:collapse;width:100%;font:400 .92rem/1.4 var(--ui);text-align:left;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.readout{min-height:1.5em;font:600 .92rem var(--ui);margin-top:8px}
+.dot{cursor:pointer}
+footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 64px;font:400 .85rem/1.5 var(--ui);color:var(--mute)}
+/* wide screens: same order as the phone, set side by side; running text stays a readable width */
+@media (min-width:960px){
+.wrap{max-width:70rem}
+section p,section h2,.callout,footer{max-width:44rem}
+header{display:flex;flex-wrap:wrap;gap:0 56px;align-items:flex-start;padding-top:64px}
+header>div{flex:1 1 0;min-width:0}
+header>.fig{margin-top:0}
+header>.toc{flex:0 0 100%;margin-top:40px}
+.lede{font-size:1.45rem}
+.pair,.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px;align-items:start}
+.pair>.two{display:block}
+#p-pred{display:flex;gap:0 48px;align-items:flex-start}
+#p-pred>div{flex:1 1 0;min-width:0}
+#p-pred>.years{margin-top:0}
+.labs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px}
+.jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes growy{from{transform:scaleY(0)}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes pop{from{transform:scale(0)}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.gx,.gy,.pop{transform-box:fill-box}
+.gx{transform-origin:left center}.gy{transform-origin:center bottom}.pop{transform-origin:center}
+.play .gx{animation:growx 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+.play .gy{animation:growy 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+.play .pop{animation:pop .45s ease-out both;animation-delay:var(--d,0s)}
+.draw{stroke-dasharray:1}
+.play .draw{animation:draw 1.6s ease-out both;animation-delay:var(--d,0s)}
+.flow{stroke-dasharray:3 9;animation:flow 1.6s linear infinite}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}.flow{display:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<div>
+<p class="date">Research and prediction, 23 December 2026</p>
+<h1>What happens to India if AI takes the desk jobs?</h1>
+<p class="lede">By the end of 2028, we predict AI will have removed <strong>18 lakh of India&rsquo;s 59.5 lakh</strong> tech and back-office jobs. The pay that stops would reach shops, villages and farms. Our confidence is low.</p>
+</div>
+<div class="fig chart" id="hero-fig">
+<fieldset><legend>Show the end of</legend><span class="seg"><input type="radio" name="hy" id="hy-27" value="2027"><label for="hy-27">2027</label><input type="radio" name="hy" id="hy-28" value="2028" checked><label for="hy-28">2028</label><input type="radio" name="hy" id="hy-31" value="2031"><label for="hy-31">2031</label></span></fieldset>
+<p class="sub">Each dot is one lakh of the 59.5 lakh workers.</p>
+<div id="c-dots"></div>
+<div class="legend"><span><i style="background:var(--c2)"></i>Gone, central guess</span><span><i style="background:var(--c5)"></i>Could also go</span><span><i style="background:var(--grey)"></i>Still working</span></div>
+<div class="big" aria-live="polite">
+<div><b id="h-gone">18 lakh</b><span id="h-gone-r">tech jobs gone, range 9 to 24 lakh</span></div>
+<div><b id="h-more">22 lakh</b><span id="h-more-r">city and village jobs lose support, range 9 to 33 lakh</span></div>
+<div><b id="h-cash">&#8377;55k cr</b><span id="h-cash-r">a year less spent and sent home, range 23k to 85k crore</span></div>
+</div>
+</div>
+<nav class="toc" aria-label="Sections"><a href="#predict">Prediction</a><a href="#speed">AI speed</a><a href="#jobs">Five jobs</a><a href="#explore">Try it</a><a href="#ripple">Where it spreads</a><a href="#now">Today</a><a href="#method">Method</a></nav>
+</header>
+
+<main class="wrap">
+<section id="predict">
+<h2>The prediction</h2>
+<div class="fig chart" id="p-pred">
+<div>
+<h3>Jobs gone, and jobs around them that lose support</h3>
+<p class="sub">Dot is the central guess, the bar is the range. Lakh.</p>
+<div class="legend"><span><i style="background:var(--c2)"></i>Tech jobs gone</span><span><i style="background:var(--c1)"></i>City and village jobs losing support</span></div>
+<div id="c-pred"></div>
+</div>
+<div class="years">
+<div class="year"><b>2027</b><div><p><strong>Hiring freezes before layoffs.</strong> Fewer first jobs, people who leave are not replaced.</p><p>About 6 lakh of these jobs gone, 1 in 10.</p></div></div>
+<div class="year"><b>2028</b><div><p><strong>Teams shrink.</strong> AI does whole tasks in code, support and back office.</p><p>About 18 lakh gone, 3 in 10. Home sales and unsecured loans in IT cities weaken.</p></div></div>
+<div class="year"><b>2031</b><div><p><strong>More than half gone</strong> unless new kinds of work appear fast.</p><p>About 33 lakh gone and 43 lakh more jobs exposed. Villages feel it through money that stops arriving.</p></div></div>
+</div>
+</div>
+<div class="callout"><p><b>What would prove this too fast:</b> if by the end of 2027 AI agents still fail most freelance projects, IT firms keep adding staff and entry-level openings grow year on year. <b>Too slow:</b> if the best agent passes 70% of those projects and the five largest IT firms shrink for two quarters running.</p></div>
+</section>
+
+<section id="speed">
+<h2>How fast AI has moved</h2>
+<p>Four years ago AI wrote paragraphs. Today it finishes some real projects on its own. The first chart shows how far that has moved.</p>
+<div class="fig chart"><h3>AI went from seconds of work to about a day of it</h3>
+<div class="legend"><span><i style="background:var(--c1)"></i>Measured by METR</span><span><i style="background:var(--c2)"></i>Our extension to 2028</span></div>
+<div id="c-metr"></div>
+<p class="src">Log scale, mostly software tasks. The red fan is our own extrapolation, so read it only as a direction.</p>
+<details class="src"><summary>Sources and notes</summary><p>Task length, in skilled-person time, finished half the time. Points: <a href="https://en.wikipedia.org/wiki/METR">METR results on Wikipedia</a> and <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">METR, Nov 2026</a> (up to 27 hours, a different task set). The fan starts at 27 hours and doubles every 6.5 months (slow, the <a href="https://metr.org/blog/2026-01-29-time-horizon-1-1/">2019 to 2026 average</a>), 4.3 months (middle, since 2023) or 3 months (fast). METR calls readings above 16 hours unreliable, so treat this as a direction.</p></details></div>
+
+<div class="pair">
+<div class="fig chart"><h3>It now finishes 4 in 10 real freelance projects</h3><div id="c-rli"></div>
+<p class="src">59 in 100 projects still fail.</p>
+<details class="src"><summary>Sources and notes</summary><p>Best score on the Remote Labor Index, 240 projects. From 2.5% to 41.3% in about a year.  <a href="https://scale.com/blog/rli">Scale</a>, <a href="https://cellcog.ai/blog/remote-labor-index-fable-5-2/">score history</a>.</p></details></div>
+
+<div class="fig chart"><h3>Three companies' best models are within a few points</h3><div id="c-aa"></div>
+<p class="src">Artificial Analysis Intelligence Index as printed in <a href="https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732">OpenAI's 11 December table</a>. Grok, Muse and Opus 5.6 are not in that table.</p></div>
+</div>
+<div class="fig chart"><h3>Major releases now arrive every few weeks</h3>
+<p class="sub">Five companies since ChatGPT. Tap a dot to see the model.</p><div id="c-lanes"></div><div class="readout" id="lane-read" aria-live="polite">Each dot is one release. The line marks today.</div>
+<p class="src">A selection, not every model.</p>
+<details class="src"><summary>Sources and notes</summary><p>Latest releases checked on company pages: <a href="https://www.anthropic.com/claude/opus">Anthropic</a>, <a href="https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732">OpenAI</a>, <a href="https://blog.google/intl/en-in/products/introducing-gemini-4-neon/">Google</a>, <a href="https://docs.grok.com/developers/release-notes">xAI</a>, <a href="https://about.fb.com/news/2026/10/introducing-muse-wonder-models/">Meta</a>. Older dates mostly from Wikipedia: <a href="https://en.wikipedia.org/wiki/GPT_(OpenAI_model)">OpenAI</a>, <a href="https://en.wikipedia.org/wiki/Claude_(AI)">Claude</a>, <a href="https://en.wikipedia.org/wiki/Gemini_(language_model)">Gemini</a>, <a href="https://en.wikipedia.org/wiki/Grok_(chatbot)">Grok</a>, <a href="https://en.wikipedia.org/wiki/Llama_(language_model)">Llama</a>, <a href="https://en.wikipedia.org/wiki/Muse_(language_model)">Muse</a>.</p></details></div>
+<div class="labs">
+<div class="lab"><span>OpenAI</span><div><b>GPT-6.3 Astra</b>11 Dec 2026. Can work on one task for more than a day.</div></div>
+<div class="lab"><span>Anthropic</span><div><b>Claude Opus 5.6 and Fable 5.2</b>21 Dec and 9 Nov 2026. Fable 5.2 leads the freelance test below.</div></div>
+<div class="lab"><span>Google</span><div><b>Gemini 4 Neon and Carbon</b>18 and 10 Nov 2026. Aimed at coding and office work.</div></div>
+<div class="lab"><span>xAI</span><div><b>Grok 4.7</b>21 Sep 2026. Coding, agent tasks and knowledge work.</div></div>
+<div class="lab"><span>Meta</span><div><b>Muse Wonder</b>12 Oct 2026. Agents for law, finance, health and code.</div></div>
+</div>
+
+</section>
+
+<section id="jobs">
+<h2>The five jobs</h2>
+<p>The five occupations where <a href="https://anthropic.com/research/labor-market-impacts">Anthropic saw the most AI use on real tasks</a> (US data, March 2026). The bar is observed use, not jobs lost. <a href="https://supgrade.github.io/where-ai-value-lands/data/most-exposed-occupations">Full ranking</a>.</p>
+<div class="jobs">
+<div class="job chart"><div class="top"><h3>Computer programmers</h3><div class="gauge" data-v="74.5"></div></div><p><b>AI can:</b> work alone for hours on code.</p><p><b>Still weak:</b> finishing whole projects well.</p><p><b>India:</b> <a href="https://lapaasvoice.com/india-ai-ml-hiring-grows-20-in-october-november-2026">IT hiring down 5%</a>, Oct and Nov 2026. Some <a href="https://dailyaibrief.com/news/india-it-hiring-engineering-graduates-ai-placements-drop-7c09ABHj">campus placements down 10% to 50%</a>.</p></div>
+<div class="job chart"><div class="top"><h3>Customer service</h3><div class="gauge" data-v="70.1"></div></div><p><b>AI can:</b> answer routine calls and chats. Salesforce <a href="https://www.theregister.com/2025/09/02/salesforce_4000_jobs_ai">cut about 4,000 support roles</a>.</p><p><b>Still weak:</b> only <a href="https://axis-intelligence.com/ai-customer-service-statistics/">7% to 9% of issues</a> are solved by AI alone.</p><p><b>India:</b> business-process hiring still <a href="https://lapaasvoice.com/india-ai-ml-hiring-grows-20-in-october-november-2026">up 7%</a>.</p></div>
+<div class="job chart"><div class="top"><h3>Data entry</h3><div class="gauge" data-v="67.1"></div></div><p><b>AI can:</b> read pages and forms.</p><p><b>Still weak:</b> <a href="https://invoicedataextraction.com/blog/ocr-benchmarks">field-level accuracy on invoices</a> is unproven by benchmarks.</p><p><b>India:</b> an <a href="https://icrier.org/pdf/AI-and-Jobs.pdf">IT-sector survey</a> lists it among declining roles.</p></div>
+<div class="job chart"><div class="top"><h3>Medical records</h3><div class="gauge" data-v="66.7"></div></div><p><b>AI can:</b> code common diagnoses near working quality (<a href="https://www.medrxiv.org/content/10.1101/2025.07.30.25330916v1.full.pdf">2025 review</a>, not peer reviewed).</p><p><b>Still weak:</b> rare and complex cases.</p><p><b>India:</b> coding vendors <a href="https://medicalbuyer.co.in/inside-indias-medical-coding-army-and-carlyles-usd-400m-bet-on-ai/">now sell themselves as AI-first</a>.</p></div>
+<div class="job chart"><div class="top"><h3>Market research</h3><div class="gauge" data-v="64.8"></div></div><p><b>AI can:</b> write analysis and slides. One maker's test: <a href="https://openai.com/index/introducing-gpt-5-2/">matched professionals 70.9% of the time</a> (Dec 2025).</p><p><b>Still weak:</b> messy, open questions.</p><p><b>India:</b> about <a href="https://www.research-live.com/article/news/indias-market-research-industry-valued-at-32bn/id/5134253">1.45 lakh people</a> in research (2024).</p></div>
+</div>
+</section>
+
+<section id="explore">
+<h2>Try your own scenario</h2>
+<p>Each square is 1% of 59.5 lakh tech and back-office workers. These are stress scenarios, separate from the prediction. Fast is the hardest one.</p>
+<div class="pair">
+<div class="fig chart">
+<fieldset style="border:0;padding:0;margin:0"><legend class="src" style="margin:0 0 6px">Speed and year</legend>
+<span class="seg"><input type="radio" name="sc" id="sc-slow" value="slow"><label for="sc-slow">Slow</label><input type="radio" name="sc" id="sc-medium" value="medium"><label for="sc-medium">Medium</label><input type="radio" name="sc" id="sc-fast" value="fast" checked><label for="sc-fast">Fast</label></span>
+<span class="seg"><input type="radio" name="yr" id="yr-28" value="2028"><label for="yr-28">2028</label><input type="radio" name="yr" id="yr-31" value="2031" checked><label for="yr-31">2031</label></span></fieldset>
+<div id="c-waffle"></div>
+<div class="stats" aria-live="polite">
+<div><b id="o-gone">41.6 lakh</b><span>tech jobs gone</span></div>
+<div><b id="o-city">49.7 lakh</b><span>city jobs lose support</span></div>
+<div><b id="o-vil">8.2 lakh</b><span>village and small-town jobs lose support</span></div>
+</div>
+<p class="src">Money sent home that stops: <b id="o-remit">3.4% to 6.5%</b> of all money sent within India. Lost spending: <b id="o-pfce">1.13%</b> of national private consumption, concentrated in a few cities.</p>
+<details><summary>Change the assumptions</summary><div class="sliders">
+<label for="a-pay">Pay compared with our bands: <b id="v-pay"></b><input id="a-pay" type="range" min="60" max="140" step="5" value="100"></label>
+<label for="a-rep">Old income replaced by new work: <b id="v-rep"></b><input id="a-rep" type="range" min="0" max="80" step="5" value="25"></label>
+<label for="a-home">Take-home sent to family elsewhere: <b id="v-home"></b><input id="a-home" type="range" min="0" max="25" step="1" value="5"></label>
+<label for="a-mult">Spending multiplier: <b id="v-mult"></b><input id="a-mult" type="range" min="1" max="2.5" step="0.1" value="1.5"></label>
+</div></details>
+</div>
+<div class="fig chart"><h3>All six cases</h3><div class="legend"><span><i style="background:var(--c2)"></i>Tech jobs gone</span><span><i style="background:var(--c1)"></i>City jobs</span><span><i style="background:var(--c3)"></i>Village jobs</span></div><div id="c-cases"></div></div>
+</div>
+</section>
+
+<section id="ripple">
+<h2>Where the loss travels</h2>
+<div class="fig chart"><h3>Where the lost pay would have gone</h3><p class="sub">Showing the <span id="s-case">fast case, 2031</span>; change it in the scenario above. Red flows reach farms and villages most directly.</p><div id="c-sankey"></div>
+<p class="src">Follows the scenario above. The split is our assumption; no source shows how tech workers divide pay. &#8377; crore a year.</p></div>
+
+<div class="two">
+<div class="fig chart"><h3>A farmer gets about a third of what a city shopper pays</h3><div id="c-farm"></div>
+<p class="src"><a href="https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58813">Reserve Bank study, 2024</a>.</p>
+<p style="font-size:.9rem">In the case above farmers lose about <b id="o-farm">&#8377;15,672 crore</b> a year, about <b id="o-farmp">0.27%</b> of farm output. Small nationally, sharper where farms supply IT cities.</p></div>
+<div class="fig chart"><h3>Households cut meat and milk first, cereals last</h3><div id="c-elas"></div>
+<p class="src">How strongly city households' spending on each food follows their budget. Higher means cut sooner. <a href="https://www.icrier.org/pdf/WP_184.pdf">ICRIER, 1999 data</a>.</p></div>
+</div>
+
+<div class="fig chart"><h3>Homes, loans, cars and street trade are most exposed</h3><div id="c-sector"></div>
+<p class="src">This ranking is our judgement, not a measurement.</p>
+<details class="src"><summary>Sources and notes</summary><p>Evidence: <a href="https://lapaasvoice.com/india-housing-sales-fall-6-1-as-tech-layoffs-hit-bengaluru-and-pune">home sales Apr to Jun 2026: Pune down 20.8%, Bengaluru down 9.2%, Chennai up 36%</a>; <a href="https://www.business-standard.com/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html">household debt 45.5% of GDP</a>; <a href="https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q3-2026">gold demand down 29%, mainly on price</a>; <a href="https://lapaasvoice.com/india-expects-52-lakh-weddings-in-25-days-generating-%E2%82%B97-5-lakh-crore-in-business">weddings projected at &#8377;7.5 lakh crore</a>; <a href="https://www.autocarpro.in/feature/gst-cut-bumper-monsoon-fuel-record-tractor-sales-in-fy26-132126">record tractor sales, driven by rain and tax cuts</a>.</p></details></div>
+
+<div class="two">
+<div class="fig chart"><h3>Karnataka alone ships 45% of registered software exports</h3><div id="c-states"></div>
+<p class="src">FY26, registered Software Technology Park units only.</p>
+<details class="src"><summary>Sources and notes</summary><p><a href="https://www.deccanchronicle.com/southern-states/telangana/telangana-retains-third-place-in-stp-exports-but-gap-with-leaders-remains-wide-1979655">Deccan Chronicle</a>, <a href="https://tradebrains.in/money/indias-it-exports-cross-7-73-lakh-crore-top-10-states-leading-the-growth-in-fy-2025-26/">Trade Brains</a>.</p></details></div>
+<div class="fig chart"><h3>A few earn much of the pay</h3><div class="legend"><span><i style="background:var(--grey)"></i>Workers</span><span><i style="background:var(--c1)"></i>Pay</span></div><div id="c-pay"></div>
+<p class="src">Assumed pay bands. The <a href="https://trak.in/stories/tcs-ceo-now-earning-333x-of-average-salary-of-tcs-employees/">TCS median</a> is about &#8377;8.4 lakh.</p></div>
+</div>
+<p style="font-size:.9rem">What share of Bengaluru's salaried jobs is IT? No reliable figure was found. CBRE counts <a href="https://therealtytoday.com/news/market-insights/india-emerges-as-the-worlds-largest-ai-talent-hub-six-indian-cities-rank-among-13-global-markets-with-over-500000-tech-workers-each-cbre">more than 10 lakh tech workers</a>; the Chief Minister has <a href="https://urbanacres.in/bengaluru-it-professionals-outnumber-silicon-valley-says-cm/">claimed 26 lakh IT professionals</a> without a method. Manufacturing, government and informal work employ many more.</p>
+</section>
+
+<section id="now">
+<h2>What the job market says today</h2>
+<div class="pair">
+<div class="fig chart"><h3>Hiring signals point both ways</h3><div id="c-signals"></div>
+<p class="src">Openings are not hires.</p>
+<details class="src"><summary>Sources and notes</summary><p><a href="https://www.peoplematters.in/news/recruiting-and-onboarding/indias-tech-hiring-drops-to-28-month-low-as-active-openings-fall-to-93000-50047">Entry-level openings, June</a>; <a href="https://trak.in/stories/it-services-hiring-demand-jumps-88-in-india-tech-jobs-increase-29/">December projection</a>; <a href="https://lapaasvoice.com/india-ai-ml-hiring-grows-20-in-october-november-2026">Naukri, Oct and Nov</a>; <a href="https://www.peoplematters.in/news/compensation-benefits/tcs-ceo-salary-jumps-to-indian-rupee28-crore-company-workforce-shrinks-by-over-23000-49779">TCS, FY26</a>.</p></details></div>
+<div class="two">
+<div class="fig chart"><h3>A poll of economists put unemployment near 10%</h3><div id="c-unemp"></div>
+<p class="src"><a href="https://www.investing.com/news/economy-news/official-india-jobless-data-is-not-accurate-say-top-independent-economists-4148534">Reuters poll, July 2025</a>: 37 of 50 economists called the official rate inaccurate; the figure shown is the median of 17 estimates.</p></div>
+<div class="fig"><h3>Can official numbers be trusted?</h3>
+<ul style="font-size:.9rem"><li>One hour of work in a week counts as employed.</li><li>The IMF gave national accounts a <a href="https://scroll.in/latest/1088861/scroll_in">"C"</a> in November 2025, before a new base year.</li><li>About <a href="https://m.thewire.in/article/economy/nearly-40-of-indian-graduates-under-the-age-of-25-are-unemployed-azim-premji-report">40% of graduates under 25 were unemployed</a> (2023).</li><li>We found no proof that figures are invented.</li></ul></div>
+</div>
+</div>
+<p style="font-size:.9rem">Workers' own side: a union says <a href="https://www.outlookbusiness.com/corporate/tcs-cut-nearly-20000-jobs-in-q2-union-alleges-forced-resignations">TCS forced out far more staff than it admitted</a> (TCS disputes this). In a self-selected poll of 2,958 Indian tech workers, <a href="https://world.storm.mg/articles/1186773">72% would change careers</a> if it cost nothing.</p>
+</section>
+
+<section id="method">
+<h2>How this was built</h2>
+<div class="pair">
+<div><p>Jobs gone = 59.5 lakh tech-industry workers (<a href="https://www.devdiscourse.com/article/business/3815815-india-fy26-tech-revenues-seen-61-pc-up-at-usd-315-bn-jobs-also-grow-nasscom">Nasscom, FY26</a>) times a share. No source counts the five jobs alone. Lost take-home uses five assumed pay bands. About 42% of it was spent with city businesses and 5% sent home; each round of spending is multiplied by 1.5; one city job needs &#8377;4 lakh of sales and one village job &#8377;2 lakh.</p>
+</div>
+<div><div class="fig"><h3>Assumed shares of jobs gone</h3>
+<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-size:.9rem;text-align:left">
+<tr><th>Case</th><th>2027</th><th>2028</th><th>2031</th></tr>
+<tr><td>Prediction, central (range)</td><td>10% (3 to 15)</td><td>30% (15 to 40)</td><td>55% (30 to 70)</td></tr>
+<tr><td>Explorer: slow</td><td></td><td>5%</td><td>10%</td></tr>
+<tr><td>Explorer: medium</td><td></td><td>15%</td><td>30%</td></tr>
+<tr><td>Explorer: fast</td><td></td><td>40%</td><td>70%</td></tr>
+</table></div>
+<p class="src">Income replaced by new work, central case: 40% in 2027, 35% in 2028, 30% in 2031.</p></div>
+</div>
+</div>
+<p><b>It could be slower:</b> firms take time to change; cheaper software can raise demand; some who cut support staff rehired; India's hiring data is mixed. <b>It could be worse:</b> capability has outrun most forecasts; home loans, rents, taxes and exports are not fully counted; jobs never created leave no layoff to count.</p>
+<p>For comparison, the government think tank <a href="https://niti.gov.in/sites/default/files/2025-10/Roadmap_for_Job_Creation_in_the_AI_Economy.pdf">NITI Aayog projected</a> tech services at 60 lakh (bad case) to 100 lakh (good case) by 2031, from 75 to 80 lakh. Our central prediction is much harsher.</p>
+</section>
+<footer>Anthropic, OpenAI, Google, xAI and Meta sell AI and benefit when it looks capable. Staffing firms and industry bodies have their own interests. Several figures were read through news reports. Researched and drafted with AI help.</footer>
+</main>
+
+<script>
+(function(){
+var N=59.5e5,CITYJOB=4e5,VILJOB=2e5,VLOCAL=0.7,PFCE=196.51e12;
+var BANDS=[[.35,4.5,.88,.60],[.35,9,.90,.50],[.20,18,.82,.40],[.08,35,.72,.30],[.02,65,.65,.25]];
+var TAKEPAY=0,CITYPAY=0;BANDS.forEach(function(b){TAKEPAY+=b[0]*b[1]*1e5*b[2];CITYPAY+=b[0]*b[1]*1e5*b[2]*b[3]});
+var SC={slow:{2028:.05,2031:.10,rep:60},medium:{2028:.15,2031:.30,rep:40},fast:{2028:.40,2031:.70,rep:25}};
+var NS="http://www.w3.org/2000/svg";
+var still=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function $(id){return document.getElementById(id)}
+function el(tag,a,text,parent){var e=document.createElementNS(NS,tag);for(var k in a)e.setAttribute(k,a[k]);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+function W(host){return Math.max(280,Math.round(host.clientWidth||340))}
+function svg(host,w,h,label){host.textContent="";return el("svg",{viewBox:"0 0 "+w+" "+h,role:"img","aria-label":label},null,host)}
+function tip(n,t){el("title",{},t,n)}
+function fill(c){return "fill:var("+c+")"}
+function stroke(c){return "stroke:var("+c+")"}
+function T(s,x,y,t,cls,anchor){var a={x:x,y:y};if(cls)a["class"]=cls;if(anchor)a["text-anchor"]=anchor;return el("text",a,t,s)}
+function bar(s,x,y,w,h,c,d,t){var r=el("rect",{x:x,y:y,width:Math.max(1,w),height:h,rx:3,"class":"gx",style:fill(c)+";--d:"+(d||0)+"s"},null,s);if(t)tip(r,t);return r}
+function lakh(v){return (v/1e5).toFixed(1)+" lakh"}
+function crore(v){return Math.round(v/1e7).toLocaleString("en-IN")}
+function inputs(){return{pay:+$("a-pay").value/100,home:+$("a-home").value/100,mult:+$("a-mult").value}}
+function run(share,rep,p){var gone=N*share,k=gone*p.pay*(1-rep),net=k*TAKEPAY,city=k*CITYPAY,home=net*p.home;
+ return{share:share,gone:gone,net:net,city:city,home:home,farm:net*0.15/3,cj:city*p.mult/CITYJOB,vj:home*p.mult*VLOCAL/VILJOB,pfce:(city+home)*p.mult/PFCE*100}}
+function scen(){var k=document.querySelector("input[name=sc]:checked").value,y=+document.querySelector("input[name=yr]:checked").value;return run(SC[k][y],+$("a-rep").value/100,inputs())}
+
+/* hero: one dot per lakh of workers */
+var HERO={2027:["6 lakh","tech jobs gone, range 2 to 9 lakh","7 lakh","city and village jobs lose support, range 2 to 11 lakh","\u20b917k cr","a year less spent and sent home, range 5k to 28k crore",6,9],
+2028:["18 lakh","tech jobs gone, range 9 to 24 lakh","22 lakh","city and village jobs lose support, range 9 to 33 lakh","\u20b955k cr","a year less spent and sent home, range 23k to 85k crore",18,24],
+2031:["33 lakh","tech jobs gone, range 18 to 42 lakh","43 lakh","city and village jobs lose support, range 20 to 58 lakh","\u20b91.1 lakh cr","a year less spent and sent home, range 51k to 1.5 lakh crore",33,42]};
+function dots(h){var y=+document.querySelector("input[name=hy]:checked").value,v=HERO[y],w=W(h),cols=w<560?10:15,rowsN=Math.ceil(60/cols),step=Math.min(w>420?46:34,w/cols),r=step*.37;
+ var s=svg(h,w,rowsN*step,v[6]+" of 59.5 lakh tech and back-office jobs gone, and up to "+v[7]+" lakh at the top of the range");
+ for(var i=0;i<60;i++){var cx=(i%cols)*step+step/2,cy=Math.floor(i/cols)*step+step/2,c=i<v[6]?"--c2":i<v[7]?"--c5":"--grey";
+  var a={"class":"pop",style:fill(c)+";--d:"+(i*.014).toFixed(3)+"s"};
+  if(i<59){a.cx=cx;a.cy=cy;a.r=r;el("circle",a,null,s)}else{a.d="M"+cx+" "+(cy-r)+" A"+r+" "+r+" 0 0 0 "+cx+" "+(cy+r)+" Z";el("path",a,null,s)}}
+ ["h-gone","h-gone-r","h-more","h-more-r","h-cash","h-cash-r"].forEach(function(id,k){$(id).textContent=v[k]})}
+
+/* prediction dumbbells */
+var PRED=[["2027",[6.0,1.8,8.9],[6.6,1.9,10.7]],["2028",[17.9,8.9,23.8],[21.6,9.1,33.1]],["2031",[32.7,17.9,41.6],[42.5,19.9,57.9]]];
+function pred(h){var w=W(h),s=svg(h,w,252,"Predicted jobs gone and jobs losing support in 2027, 2028 and 2031, with ranges");
+ var x0=44,x1=w-14,X=function(v){return x0+v/60*(x1-x0)};
+ [0,20,40,60].forEach(function(v){el("line",{x1:X(v),x2:X(v),y1:4,y2:228,style:stroke("--line")},null,s);T(s,X(v),246,v+(v===60?" lakh":""),"m",v===60?"end":"middle")});
+ PRED.forEach(function(r,i){var y=14+i*76;T(s,0,y+30,r[0],"b");
+  [[r[1],"--c2","tech jobs gone"],[r[2],"--c1","city and village jobs losing support"]].forEach(function(b,j){var yy=y+12+j*30,v=b[0];
+   el("line",{x1:X(v[1]),x2:X(v[2]),y1:yy,y2:yy,"class":"gx","stroke-width":9,"stroke-linecap":"round",style:stroke(b[1])+";opacity:.35;--d:"+(i*.25)+"s"},null,s);
+   var c=el("circle",{cx:X(v[0]),cy:yy,r:7,"class":"pop",style:fill(b[1])+";--d:"+(.5+i*.25)+"s"},null,s);tip(c,r[0]+" "+b[2]+": "+v[0]+" lakh, range "+v[1]+" to "+v[2]);
+   T(s,X(v[0]),yy-10,v[0].toFixed(0),"b","middle")})})}
+
+/* release swimlanes */
+var LABS=[["OpenAI","--c1",[["ChatGPT","2022-11-30"],["GPT-4","2023-03-14"],["GPT-4o","2024-05-13"],["o1 preview","2024-09-12"],["GPT-4.5","2025-02-27"],["GPT-5","2025-08-07"],["GPT-5.2","2025-12-11"],["GPT-5.6","2026-07-09"],["GPT-6 Astra","2026-09-03"],["GPT-6.1","2026-09-29"],["GPT-6.2","2026-11-17"],["GPT-6.3 Astra","2026-12-11"]]],
+["Anthropic","--c1",[["Claude","2023-03-14"],["Claude 2","2023-07-11"],["Claude 3","2024-03-04"],["Claude 3.5 Sonnet","2024-06-20"],["Claude 3.7","2025-02-24"],["Claude 4","2025-05-22"],["Opus 4.5","2025-11-24"],["Opus 4.6","2026-02-05"],["Opus 4.7","2026-04-16"],["Fable 5","2026-06-09"],["Opus 5","2026-07-24"],["Fable 5.1","2026-09-01"],["Opus 5.5","2026-09-22"],["Fable 5.2","2026-11-09"],["Opus 5.6","2026-12-21"]]],
+["Google","--c1",[["Gemini 1.0","2023-12-06"],["Gemini 1.5","2024-02-15"],["Gemini 2.0","2025-01-30"],["Gemini 2.5","2025-03-25"],["Gemini 3","2025-11-18"],["Gemini 3.1","2026-02-19"],["Gemini 3.5","2026-05-19"],["Gemini 3.8","2026-09-02"],["Gemini 4 Argon","2026-09-30"],["Gemini 4 Carbon","2026-11-10"],["Gemini 4 Neon","2026-11-18"]]],
+["xAI","--c1",[["Grok 1","2023-11-03"],["Grok 2","2024-08-20"],["Grok 3","2025-02-17"],["Grok 4","2025-07-09"],["Grok 4.1","2025-11-17"],["Grok 4.20","2026-03-10"],["Grok 4.5","2026-07-08"],["Grok 4.6","2026-08-12"],["Grok 4.7","2026-09-21"]]],
+["Meta","--c1",[["Llama","2023-02-24"],["Llama 2","2023-07-18"],["Llama 3","2024-04-18"],["Llama 3.1","2024-07-23"],["Llama 4","2025-04-05"],["Muse Spark","2026-04-08"],["Muse Spark 1.1","2026-07-09"],["Muse Spark 1.3","2026-09-02"],["Muse Wonder","2026-10-12"]]]];
+function yr(d){return +d.slice(0,4)+((+d.slice(5,7)-1)+(+d.slice(8,10)-1)/31)/12}
+function lanes(h){var w=W(h),s=svg(h,w,306,"Timeline of major AI model releases by five companies, getting denser toward 2026");
+ var X=function(t){return 8+(t-2022.85)/(2027.05-2022.85)*(w-16)};
+ [2023,2024,2025,2026].forEach(function(y){el("line",{x1:X(y),x2:X(y),y1:0,y2:284,style:stroke("--line")},null,s);T(s,X(y)+4,302,y,"m")});
+ el("line",{x1:X(2026.97),x2:X(2026.97),y1:0,y2:284,style:stroke("--ink"),"stroke-dasharray":"3 3"},null,s);
+ LABS.forEach(function(L,i){var y=18+i*56;T(s,0,y,L[0],"b");el("line",{x1:8,x2:w-8,y1:y+20,y2:y+20,style:stroke("--line")},null,s);
+  L[2].forEach(function(m){var cx=X(yr(m[1])),d=((yr(m[1])-2022.8)*.45).toFixed(2);
+   var c=el("circle",{cx:cx,cy:y+20,r:5,"class":"pop dot",tabindex:0,style:fill(L[1])+";--d:"+d+"s;stroke:var(--surface)","stroke-width":1.5},null,s);
+   var msg=L[0]+": "+m[0]+", "+new Date(m[1]+"T00:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});tip(c,msg);
+   var show=function(){$("lane-read").textContent=msg};c.addEventListener("click",show);c.addEventListener("focus",show)})})}
+
+/* capability and projection */
+function metr(h){var w=W(h),H=w>800?440:360,s=svg(h,w,H,"Length of task AI can finish rose from seconds in 2019 to about a day in 2026, and could reach weeks to years of work by the end of 2028");
+ var wide=w>800,x0=58,x1=w-(wide?64:8),X=function(t){return x0+(t-2019)/10*(x1-x0)},Y=function(sec){return H-32-Math.log(sec)/Math.log(3.6e7)*(H-42)};
+ [[1,"1 sec"],[60,"1 min"],[3600,"1 hour"],[28800,"1 day"],[144000,"1 week"],[601200,"1 month"],[7200000,"1 year"]].forEach(function(g){el("line",{x1:x0,x2:x1,y1:Y(g[0]),y2:Y(g[0]),style:stroke("--line")},null,s);T(s,x0-6,Y(g[0])+4,g[1],"m","end")});
+ [2019,2021,2023,2025,2027,2029].forEach(function(y){T(s,X(y),H-12,y,"m",y===2029?"end":"middle")});
+ var start=[2026.89,27*3600],end=2029,ends=[388,1519,8709].map(function(v){return v*3600});
+ el("path",{d:"M"+X(start[0])+" "+Y(start[1])+" L"+X(end)+" "+Y(ends[2])+" L"+X(end)+" "+Y(ends[0])+" Z",style:fill("--c2")+";opacity:.18"},null,s);
+ ends.forEach(function(v,i){el("path",{d:"M"+X(start[0])+" "+Y(start[1])+" L"+X(end)+" "+Y(v),fill:"none",style:stroke("--c2"),"stroke-width":i===1?3:1.5,"stroke-dasharray":"6 4"},null,s)});
+ var d=[["GPT-2",2019.12,2],["GPT-3",2020.38,9],["GPT-3.5",2022.2,36],["GPT-4",2023.2,240],["Claude 3.5 Sonnet",2024.45,660],["o1",2024.95,2280],["o3",2025.28,7260],["GPT-5",2025.6,12840],["Claude Opus 4.5",2025.88,19200],["Claude Opus 4.6",2026.1,43140],["Best in Nov 2026",2026.89,97200]];
+ el("polyline",{points:d.map(function(p){return X(p[1])+","+Y(p[2])}).join(" "),fill:"none",pathLength:1,"class":"draw",style:stroke("--c1"),"stroke-width":3},null,s);
+ d.forEach(function(p,i){var c=el("circle",{cx:X(p[1]),cy:Y(p[2]),r:4.5,"class":"pop",style:fill("--c1")+";--d:"+(i*.12)+"s"},null,s);tip(c,p[0]+": "+(p[2]<60?p[2]+" seconds":p[2]<3600?Math.round(p[2]/60)+" minutes":(p[2]/3600).toFixed(1)+" hours"))});
+ T(s,X(2022.91)-4,Y(2.2e6),"ChatGPT","m","end");el("line",{x1:X(2022.91),x2:X(2022.91),y1:Y(2.6e6),y2:H-32,style:stroke("--ink"),"stroke-dasharray":"2 4",opacity:.5},null,s);
+ ["slow","middle","fast"].forEach(function(n,i){T(s,wide?x1+8:x1,Y(ends[i])+(wide?5:(i?-6:17)),n,"b halo",wide?"start":"end")})}
+
+/* columns, horizontal bars */
+function rli(h){var w=W(h),s=svg(h,w,220,"Best Remote Labor Index score rose from 2.5% to 41.3%");
+ var d=[["Oct 25",2.5,"Manus"],["Jan 26",3.75,"Claude Opus 4.5"],["Mar",4.17,"Claude Opus 4.6"],["Jul",15.83,"Claude Fable 5"],["Sep",20.83,"GPT-6 Astra"],["Oct",21.25,"Claude Opus 5.5"],["Nov",41.3,"Claude Fable 5.2"]],step=w/d.length;
+ d.forEach(function(p,i){var bh=p[1]/45*170,x=i*step+4;var r=el("rect",{x:x,y:196-bh,width:step-8,height:bh,rx:4,"class":"gy",style:fill(i===6?"--c1":"--c4")+";--d:"+(i*.14)+"s"},null,s);tip(r,p[0]+", "+p[2]+": "+p[1]+"%");
+  T(s,x+(step-8)/2,190-bh,(i===6?"41.3":p[1].toFixed(i<3?1:0))+"%","b","middle");T(s,x+(step-8)/2,214,p[0],"m","middle")})}
+function rows(h,data,max,label,unit,track){var w=W(h),s=svg(h,w,data.length*44,label);
+ data.forEach(function(d,i){var y=i*44;T(s,0,y+13,d[0]);var bw=d[1]/max*(w-52);if(track)el("rect",{x:0,y:y+19,width:w-52,height:15,rx:3,style:fill("--line")},null,s);bar(s,0,y+19,bw,15,d[2],i*.12,d[0]+": "+d[1]+unit);T(s,bw+7,y+31,(d[3]!=null?d[3]:d[1])+unit,"b")})}
+function aa(h){rows(h,[["Claude Fable 5.2",64.8,"--c1","64.8"],["GPT-6.3 Astra",64.0,"--c1","64.0"],["Gemini 4 Neon",61.5,"--c1","61.5"],["Claude Opus 5.5",59.1,"--c1","59.1"]],70,"Intelligence index of four frontier models, from 59 to 65","")}
+function farm(h){rows(h,[["Potato",37,"--c1"],["Onion",36,"--c1"],["Tomato",33,"--c1"]],100,"Farmers get about a third of the retail price","%",true)}
+function elas(h){rows(h,[["Meat, fish, eggs",1.26,"--c1"],["Milk",1.15,"--c1"],["Sugar",0.84,"--c3"],["Vegetables, fruit",0.73,"--c3"],["Cereals",0.09,"--grey"]],1.5,"Cereals are cut least when money is short","")}
+function states(h){rows(h,[["Karnataka",45,"--c1"],["Maharashtra",21,"--c1"],["Telangana",15,"--c1"],["Tamil Nadu",8,"--c1"],["All others",11,"--grey"]],50,"Karnataka holds 45% of registered software exports","%")}
+function unemp(h){rows(h,[["Official rate, June 2025",5.6,"--grey"],["Economists' median estimate",10,"--c1","about 10"]],13,"Economists' median estimate is about twice the official rate","%")}
+function payb(h){var w=W(h),s=svg(h,w,5*46,"Share of workers and of pay in each assumed band"),d=[["\u20b93 to 6 lakh",35,13],["\u20b96 to 12 lakh",35,25],["\u20b912 to 25 lakh",20,29],["\u20b925 to 50 lakh",8,23],["Above \u20b950 lakh",2,11]];
+ d.forEach(function(p,i){var y=i*46;T(s,0,y+13,p[0]);var m=(w-48)/40;bar(s,0,y+17,p[1]*m,10,"--grey",i*.1);T(s,p[1]*m+5,y+26,p[1]+"%","m");bar(s,0,y+29,p[2]*m,10,"--c1",i*.1+.2);T(s,p[2]*m+5,y+38,p[2]+"%","m")})}
+
+/* diverging signal bars */
+function signals(h){var w=W(h),d=[["Entry-level openings, Jun, year on year",-44],["Entry-level openings, Dec projection",15],["All tech openings, Dec projection",29],["IT and software hiring, Oct and Nov",-5],["Business-process hiring, Oct and Nov",7],["TCS headcount, FY26",-3.9]];
+ var s=svg(h,w,d.length*46,"Some hiring measures fell and others rose");var mid=w*0.56,m=(w-mid-40)/30;m=Math.min(m,(mid-40)/46);
+ 
+ d.forEach(function(p,i){var y=i*46,up=p[1]>0,bw=Math.abs(p[1])*m;T(s,0,y+13,p[0]);el("line",{x1:mid,x2:mid,y1:y+17,y2:y+39,style:stroke("--mute")},null,s);
+  var r=el("rect",{x:up?mid:mid-bw,y:y+20,width:bw,height:16,rx:3,"class":up?"gx":"pop",style:fill(up?"--c1":"--c2")+";--d:"+(i*.12)+"s"},null,s);tip(r,p[0]+": "+p[1]+"%");
+  T(s,up?mid+bw+6:mid-bw-6,y+33,(up?"+":"\u2212")+Math.abs(p[1])+"%","b",up?"start":"end")})}
+
+/* sector heat strip */
+function sector(h){var d=[["Homes and construction",3],["Bank loans, especially without collateral",3],["Cabs, autos, street food, domestic help",3],["Cars",3],["Two-wheelers",2],["Insurance",2],["Gold and jewellery",2],["Weddings",2],["Tractors and farm machines",1]];
+ var w=W(h),nc=w>800?2:1,per=Math.ceil(d.length/nc),cw=(w-(nc-1)*48)/nc,s=svg(h,w,per*40,"Housing, loans and street trade are most exposed; tractors least"),names={3:"High",2:"Medium",1:"Low"},cols={3:"--c2",2:"--c5",1:"--grey"};
+ d.forEach(function(p,i){var ox=Math.floor(i/per)*(cw+48),y=(i%per)*40,seg=(cw-70)/3;T(s,ox,y+13,p[0]);for(var k=0;k<3;k++)el("rect",{x:ox+k*seg,y:y+19,width:seg-4,height:11,rx:3,style:fill("--line")},null,s);
+  for(var k2=0;k2<p[1];k2++)bar(s,ox+k2*seg,y+19,seg-4,11,cols[p[1]],i*.07+k2*.15);T(s,ox+cw,y+30,names[p[1]],"b","end")})}
+
+/* observed AI use per job, as a bar out of 100% */
+function gauges(){document.querySelectorAll(".gauge").forEach(function(h){var v=+h.getAttribute("data-v"),w=W(h),s=svg(h,w,26,v+"% observed AI use"),bw=w-64;
+ el("rect",{x:0,y:6,width:bw,height:12,rx:3,style:fill("--line")},null,s);bar(s,0,6,bw*v/100,12,"--c1",0);T(s,w,17,v+"%","b","end")})}
+
+/* waffle */
+function waffle(h){var r=scen(),n=Math.round(r.share*100),w=W(h),cols=w<520?10:20,rowsN=100/cols,gap=4,size=Math.min(30,(w-(cols-1)*gap)/cols),H=rowsN*(size+gap);
+ var s=svg(h,w,H,n+" of 100 squares show jobs gone"),off=w<520?(w-cols*(size+gap)+gap)/2:0;
+ for(var i=0;i<100;i++){var g=i<n;el("rect",{x:off+(i%cols)*(size+gap),y:Math.floor(i/cols)*(size+gap),width:size,height:size,rx:5,"class":g?"pop":"",style:fill(g?"--c2":"--grey")+";--d:"+(i*.008)+"s"},null,s)}}
+function cases(h){var p=inputs(),list=[];["slow","medium","fast"].forEach(function(k){[2028,2031].forEach(function(y){list.push([k.charAt(0).toUpperCase()+k.slice(1)+" "+y,run(SC[k][y],SC[k].rep/100,p)])})});
+ var w=W(h),s=svg(h,w,list.length*68,"Jobs affected in six cases"),max=Math.max.apply(null,list.map(function(o){return Math.max(o[1].gone,o[1].cj,o[1].vj)}));
+ list.forEach(function(o,i){var y=i*68;T(s,0,y+13,o[0],"b");[[o[1].gone,"--c2"],[o[1].cj,"--c1"],[o[1].vj,"--c3"]].forEach(function(b,j){var bw=b[0]/max*(w-46);bar(s,0,y+20+j*14,bw,12,b[1],i*.08);T(s,bw+6,y+30+j*14,(b[0]/1e5).toFixed(1),"m")})})}
+
+/* money flow */
+function sankey(h){var r=scen(),p=inputs(),w=W(h);
+ var d=[["Rent and home costs",.13,"--grey"],["Food at home and out",.11,"--c2"],["Cabs, autos, fuel",.04,"--grey"],["Help and services",.04,"--grey"],["Goods, gold, weddings",.10,"--grey"],["Loan repayments",.12,"--grey"],["Insurance, savings",.15,"--grey"],["Sent home",p.home,"--c2"],["School, health, other",.31-p.home,"--grey"]];
+ var H=470,s=svg(h,w,H,"Where lost take-home pay would have gone"),lx=4,rx=Math.round(w*(w>800?0.72:0.42)),total=330,ly=76,ry=52;
+ el("rect",{x:lx,y:ly,width:12,height:total,rx:4,style:fill("--c2")},null,s);
+ T(s,0,16,"Lost pay a year","m");T(s,0,34,"\u20b9"+crore(r.net)+" cr","b halo");var acc=ly;
+ d.forEach(function(c,i){var th=Math.max(2,c[1]*total),slot=Math.max(44,th+6),a=acc+th/2,b=ry+slot/2,mx=(lx+12+rx)/2;
+  var path="M"+(lx+12)+" "+a+" C"+mx+" "+a+" "+mx+" "+b+" "+rx+" "+b;
+  el("path",{d:path,fill:"none","stroke-width":th,style:stroke(c[2])+";opacity:"+(c[2]==="--c2"?.55:.75)},null,s);
+  if(c[1]>0)el("path",{d:path,fill:"none","class":"flow","stroke-width":Math.min(2.5,th),style:stroke("--ink")+";opacity:.3"},null,s);
+  el("rect",{x:rx,y:b-th/2,width:8,height:th,rx:2,style:fill(c[2])},null,s);
+  T(s,rx+14,b-2,c[0]);T(s,rx+14,b+15,"\u20b9"+crore(r.net*c[1])+" cr","b");acc+=th;ry+=slot});
+ s.setAttribute("viewBox","0 0 "+w+" "+Math.max(H,ry+4))}
+
+var CH={"c-dots":dots,"c-pred":pred,"c-lanes":lanes,"c-metr":metr,"c-rli":rli,"c-aa":aa,"c-farm":farm,"c-elas":elas,"c-states":states,"c-unemp":unemp,"c-pay":payb,"c-signals":signals,"c-sector":sector,"c-waffle":waffle,"c-cases":cases,"c-sankey":sankey};
+function draw(id){var h=$(id);if(h)CH[id](h)}
+function update(){var r=scen();$("o-gone").textContent=lakh(r.gone);$("o-city").textContent=lakh(r.cj);$("o-vil").textContent=lakh(r.vj);
+ $("o-remit").textContent=(r.home/4.6e12*100).toFixed(1)+"% to "+(r.home/2.4e12*100).toFixed(1)+"%";$("o-pfce").textContent=r.pfce.toFixed(2)+"%";
+ $("o-farm").textContent="\u20b9"+crore(r.farm)+" crore";$("o-farmp").textContent=(r.farm/57e12*100).toFixed(2)+"%";
+ $("v-pay").textContent=$("a-pay").value+"%";$("v-rep").textContent=$("a-rep").value+"%";$("v-home").textContent=$("a-home").value+"%";$("v-mult").textContent=(+$("a-mult").value).toFixed(1);
+ $("s-case").textContent=document.querySelector("input[name=sc]:checked").value+" case, "+document.querySelector("input[name=yr]:checked").value;
+ draw("c-waffle");draw("c-cases");draw("c-sankey")}
+document.querySelectorAll("input[name=hy]").forEach(function(x){x.addEventListener("change",function(){var h=$("c-dots");draw("c-dots");if(!still){h.parentNode.classList.add("play")}})});
+document.querySelectorAll("input[name=sc]").forEach(function(x){x.addEventListener("change",function(){$("a-rep").value=SC[x.value].rep;update()})});
+document.querySelectorAll("input[name=yr],input[type=range]").forEach(function(x){x.addEventListener("input",update);x.addEventListener("change",update)});
+function all(){for(var id in CH)draw(id);gauges();update()}
+all();
+var last=document.documentElement.clientWidth,timer;
+window.addEventListener("resize",function(){var n=document.documentElement.clientWidth;if(n===last)return;last=n;clearTimeout(timer);timer=setTimeout(all,200)});
+/* replay entry animation when a chart first comes into view; charts are complete without it */
+if(!still&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;io.unobserve(t);t.classList.add("play");})},{threshold:.25});
+ document.querySelectorAll(".chart,.job").forEach(function(c){io.observe(c)})}
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
