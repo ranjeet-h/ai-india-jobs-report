@@ -1,0 +1,180 @@
+topic,figure,value,unit,period_or_date,type,source,url,accessed,note
+Five occupations,Computer programmers: observed AI exposure,74.5,% of tasks,"published 2026-03-05, US data",measured,"Anthropic, Labor market impacts of AI",https://anthropic.com/research/labor-market-impacts,2026-12-23,"Use of AI on tasks, not jobs lost. Some values read from a reproduction: https://supgrade.github.io/where-ai-value-lands/data/most-exposed-occupations"
+Five occupations,Customer service representatives: observed AI exposure,70.1,% of tasks,"published 2026-03-05, US data",measured,"Anthropic, Labor market impacts of AI",https://anthropic.com/research/labor-market-impacts,2026-12-23,"Use of AI on tasks, not jobs lost. Some values read from a reproduction: https://supgrade.github.io/where-ai-value-lands/data/most-exposed-occupations"
+Five occupations,Data entry keyers: observed AI exposure,67.1,% of tasks,"published 2026-03-05, US data",measured,"Anthropic, Labor market impacts of AI",https://anthropic.com/research/labor-market-impacts,2026-12-23,"Use of AI on tasks, not jobs lost. Some values read from a reproduction: https://supgrade.github.io/where-ai-value-lands/data/most-exposed-occupations"
+Five occupations,Medical record specialists: observed AI exposure,66.7,% of tasks,"published 2026-03-05, US data",measured,"Anthropic, Labor market impacts of AI",https://anthropic.com/research/labor-market-impacts,2026-12-23,"Use of AI on tasks, not jobs lost. Some values read from a reproduction: https://supgrade.github.io/where-ai-value-lands/data/most-exposed-occupations"
+Five occupations,Market research analysts and marketing specialists: observed AI exposure,64.8,% of tasks,"published 2026-03-05, US data",measured,"Anthropic, Labor market impacts of AI",https://anthropic.com/research/labor-market-impacts,2026-12-23,"Use of AI on tasks, not jobs lost. Some values read from a reproduction: https://supgrade.github.io/where-ai-value-lands/data/most-exposed-occupations"
+Anthropic India,Share of Claude chat-app use coming from India,5.8,%,"data Nov 2025, published 2026-02-16",measured,Anthropic India country brief,https://anthropic.com/research/india-brief-economic-index,2026-12-23,"Use of one product, not jobs"
+Anthropic India,Share of Indian tasks that are software related,45.2,%,"data Nov 2025, published 2026-02-16",measured,Anthropic India country brief,https://anthropic.com/research/india-brief-economic-index,2026-12-23,
+Model releases,OpenAI: ChatGPT,2022-11-30,release date,2022-11-30,measured,Wikipedia,https://en.wikipedia.org/wiki/GPT_(OpenAI_model),2026-12-23,
+Model releases,OpenAI: GPT-4,2023-03-14,release date,2023-03-14,measured,Wikipedia,https://en.wikipedia.org/wiki/GPT_(OpenAI_model),2026-12-23,
+Model releases,OpenAI: GPT-4o,2024-05-13,release date,2024-05-13,measured,Wikipedia,https://en.wikipedia.org/wiki/GPT_(OpenAI_model),2026-12-23,
+Model releases,OpenAI: o1 preview,2024-09-12,release date,2024-09-12,measured,Wikipedia,https://en.wikipedia.org/wiki/GPT_(OpenAI_model),2026-12-23,
+Model releases,OpenAI: GPT-4.5,2025-02-27,release date,2025-02-27,measured,Wikipedia,https://en.wikipedia.org/wiki/GPT_(OpenAI_model),2026-12-23,
+Model releases,OpenAI: GPT-5,2025-08-07,release date,2025-08-07,measured,Wikipedia,https://en.wikipedia.org/wiki/GPT_(OpenAI_model),2026-12-23,
+Model releases,OpenAI: GPT-5.2,2025-12-11,release date,2025-12-11,measured,Wikipedia,https://en.wikipedia.org/wiki/GPT_(OpenAI_model),2026-12-23,
+Model releases,OpenAI: GPT-5.6,2026-07-09,release date,2026-07-09,measured,Wikipedia,https://en.wikipedia.org/wiki/GPT_(OpenAI_model),2026-12-23,
+Model releases,OpenAI: GPT-6 Astra,2026-09-03,release date,2026-09-03,measured,Wikipedia,https://en.wikipedia.org/wiki/GPT_(OpenAI_model),2026-12-23,
+Model releases,OpenAI: GPT-6.1,2026-09-29,release date,2026-09-29,measured,Wikipedia,https://en.wikipedia.org/wiki/GPT_(OpenAI_model),2026-12-23,
+Model releases,OpenAI: GPT-6.2,2026-11-17,release date,2026-11-17,measured,Wikipedia,https://en.wikipedia.org/wiki/GPT_(OpenAI_model),2026-12-23,
+Model releases,OpenAI: GPT-6.3 Astra,2026-12-11,release date,2026-12-11,measured,Company page,https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732,2026-12-23,
+Model releases,Anthropic: Claude,2023-03-14,release date,2023-03-14,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Claude 2,2023-07-11,release date,2023-07-11,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Claude 3,2024-03-04,release date,2024-03-04,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Claude 3.5 Sonnet,2024-06-20,release date,2024-06-20,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Claude 3.7,2025-02-24,release date,2025-02-24,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Claude 4,2025-05-22,release date,2025-05-22,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Opus 4.5,2025-11-24,release date,2025-11-24,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Opus 4.6,2026-02-05,release date,2026-02-05,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Opus 4.7,2026-04-16,release date,2026-04-16,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Fable 5,2026-06-09,release date,2026-06-09,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Opus 5,2026-07-24,release date,2026-07-24,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Fable 5.1,2026-09-01,release date,2026-09-01,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Opus 5.5,2026-09-22,release date,2026-09-22,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Fable 5.2,2026-11-09,release date,2026-11-09,measured,Wikipedia,https://en.wikipedia.org/wiki/Claude_(AI),2026-12-23,
+Model releases,Anthropic: Opus 5.6,2026-12-21,release date,2026-12-21,measured,Company page,https://www.anthropic.com/claude/opus,2026-12-23,
+Model releases,Google: Gemini 1.0,2023-12-06,release date,2023-12-06,measured,Wikipedia,https://en.wikipedia.org/wiki/Gemini_(language_model),2026-12-23,
+Model releases,Google: Gemini 1.5,2024-02-15,release date,2024-02-15,measured,Wikipedia,https://en.wikipedia.org/wiki/Gemini_(language_model),2026-12-23,
+Model releases,Google: Gemini 2.0,2025-01-30,release date,2025-01-30,measured,Wikipedia,https://en.wikipedia.org/wiki/Gemini_(language_model),2026-12-23,
+Model releases,Google: Gemini 2.5,2025-03-25,release date,2025-03-25,measured,Wikipedia,https://en.wikipedia.org/wiki/Gemini_(language_model),2026-12-23,
+Model releases,Google: Gemini 3,2025-11-18,release date,2025-11-18,measured,Wikipedia,https://en.wikipedia.org/wiki/Gemini_(language_model),2026-12-23,
+Model releases,Google: Gemini 3.1,2026-02-19,release date,2026-02-19,measured,Wikipedia,https://en.wikipedia.org/wiki/Gemini_(language_model),2026-12-23,
+Model releases,Google: Gemini 3.5,2026-05-19,release date,2026-05-19,measured,Wikipedia,https://en.wikipedia.org/wiki/Gemini_(language_model),2026-12-23,
+Model releases,Google: Gemini 3.8,2026-09-02,release date,2026-09-02,measured,Wikipedia,https://en.wikipedia.org/wiki/Gemini_(language_model),2026-12-23,
+Model releases,Google: Gemini 4 Argon,2026-09-30,release date,2026-09-30,measured,Wikipedia,https://en.wikipedia.org/wiki/Gemini_(language_model),2026-12-23,
+Model releases,Google: Gemini 4 Carbon,2026-11-10,release date,2026-11-10,measured,Wikipedia,https://en.wikipedia.org/wiki/Gemini_(language_model),2026-12-23,
+Model releases,Google: Gemini 4 Neon,2026-11-18,release date,2026-11-18,measured,Company page,https://blog.google/intl/en-in/products/introducing-gemini-4-neon/,2026-12-23,
+Model releases,xAI: Grok 1,2023-11-03,release date,2023-11-03,measured,Wikipedia,https://en.wikipedia.org/wiki/Grok_(chatbot),2026-12-23,
+Model releases,xAI: Grok 2,2024-08-20,release date,2024-08-20,measured,Wikipedia,https://en.wikipedia.org/wiki/Grok_(chatbot),2026-12-23,
+Model releases,xAI: Grok 3,2025-02-17,release date,2025-02-17,measured,Wikipedia,https://en.wikipedia.org/wiki/Grok_(chatbot),2026-12-23,
+Model releases,xAI: Grok 4,2025-07-09,release date,2025-07-09,measured,Wikipedia,https://en.wikipedia.org/wiki/Grok_(chatbot),2026-12-23,
+Model releases,xAI: Grok 4.1,2025-11-17,release date,2025-11-17,measured,Wikipedia,https://en.wikipedia.org/wiki/Grok_(chatbot),2026-12-23,
+Model releases,xAI: Grok 4.20,2026-03-10,release date,2026-03-10,measured,Wikipedia,https://en.wikipedia.org/wiki/Grok_(chatbot),2026-12-23,
+Model releases,xAI: Grok 4.5,2026-07-08,release date,2026-07-08,measured,Wikipedia,https://en.wikipedia.org/wiki/Grok_(chatbot),2026-12-23,
+Model releases,xAI: Grok 4.6,2026-08-12,release date,2026-08-12,measured,Wikipedia,https://en.wikipedia.org/wiki/Grok_(chatbot),2026-12-23,
+Model releases,xAI: Grok 4.7,2026-09-21,release date,2026-09-21,measured,Company page,https://docs.grok.com/developers/release-notes,2026-12-23,
+Model releases,Meta: Llama,2023-02-24,release date,2023-02-24,measured,Wikipedia,https://en.wikipedia.org/wiki/Llama_(language_model),2026-12-23,
+Model releases,Meta: Llama 2,2023-07-18,release date,2023-07-18,measured,Wikipedia,https://en.wikipedia.org/wiki/Llama_(language_model),2026-12-23,
+Model releases,Meta: Llama 3,2024-04-18,release date,2024-04-18,measured,Wikipedia,https://en.wikipedia.org/wiki/Llama_(language_model),2026-12-23,
+Model releases,Meta: Llama 3.1,2024-07-23,release date,2024-07-23,measured,Wikipedia,https://en.wikipedia.org/wiki/Llama_(language_model),2026-12-23,
+Model releases,Meta: Llama 4,2025-04-05,release date,2025-04-05,measured,Wikipedia,https://en.wikipedia.org/wiki/Llama_(language_model),2026-12-23,
+Model releases,Meta: Muse Spark,2026-04-08,release date,2026-04-08,measured,Wikipedia,https://en.wikipedia.org/wiki/Muse_(language_model),2026-12-23,
+Model releases,Meta: Muse Spark 1.1,2026-07-09,release date,2026-07-09,measured,Wikipedia,https://en.wikipedia.org/wiki/Muse_(language_model),2026-12-23,
+Model releases,Meta: Muse Spark 1.3,2026-09-02,release date,2026-09-02,measured,Wikipedia,https://en.wikipedia.org/wiki/Muse_(language_model),2026-12-23,
+Model releases,Meta: Muse Wonder,2026-10-12,release date,2026-10-12,measured,Company page,https://about.fb.com/news/2026/10/introducing-muse-wonder-models/,2026-12-23,
+Task length (METR),GPT-2: task length finished half the time,2,seconds of skilled-person work,model released about 2019,measured,METR results as tabulated on Wikipedia,https://en.wikipedia.org/wiki/METR,2026-12-23,Mostly software tasks
+Task length (METR),GPT-3: task length finished half the time,9,seconds of skilled-person work,model released about 2020,measured,METR results as tabulated on Wikipedia,https://en.wikipedia.org/wiki/METR,2026-12-23,Mostly software tasks
+Task length (METR),GPT-3.5: task length finished half the time,36,seconds of skilled-person work,model released about 2022,measured,METR results as tabulated on Wikipedia,https://en.wikipedia.org/wiki/METR,2026-12-23,Mostly software tasks
+Task length (METR),GPT-4: task length finished half the time,240,seconds of skilled-person work,model released about 2023,measured,METR results as tabulated on Wikipedia,https://en.wikipedia.org/wiki/METR,2026-12-23,Mostly software tasks
+Task length (METR),Claude 3.5 Sonnet: task length finished half the time,660,seconds of skilled-person work,model released about 2024,measured,METR results as tabulated on Wikipedia,https://en.wikipedia.org/wiki/METR,2026-12-23,Mostly software tasks
+Task length (METR),o1: task length finished half the time,2280,seconds of skilled-person work,model released about 2024,measured,METR results as tabulated on Wikipedia,https://en.wikipedia.org/wiki/METR,2026-12-23,Mostly software tasks
+Task length (METR),o3: task length finished half the time,7260,seconds of skilled-person work,model released about 2025,measured,METR results as tabulated on Wikipedia,https://en.wikipedia.org/wiki/METR,2026-12-23,Mostly software tasks
+Task length (METR),GPT-5: task length finished half the time,12840,seconds of skilled-person work,model released about 2025,measured,METR results as tabulated on Wikipedia,https://en.wikipedia.org/wiki/METR,2026-12-23,Mostly software tasks
+Task length (METR),Claude Opus 4.5: task length finished half the time,19200,seconds of skilled-person work,model released about 2025,measured,METR results as tabulated on Wikipedia,https://en.wikipedia.org/wiki/METR,2026-12-23,Mostly software tasks
+Task length (METR),Claude Opus 4.6: task length finished half the time,43140,seconds of skilled-person work,model released about 2026,measured,METR results as tabulated on Wikipedia,https://en.wikipedia.org/wiki/METR,2026-12-23,Mostly software tasks
+Task length (METR),Best in Nov 2026: task length finished half the time,97200,seconds of skilled-person work,2026-11-20,measured,"METR, Q4 2026 update",https://metr.org/blog/2026-11-20-q4-2026-capability-update/,2026-12-23,Mostly software tasks. METR treats readings above 16 hours as unreliable
+Task length (METR),"Doubling time, 2019 to 2026",196.5,days,published 2026-01-29,measured,"METR, Time Horizon 1.1",https://metr.org/blog/2026-01-29-time-horizon-1-1/,2026-12-23,
+Task length (METR),Doubling time since 2023,131,days,published 2026-01-29,measured,"METR, Time Horizon 1.1",https://metr.org/blog/2026-01-29-time-horizon-1-1/,2026-12-23,
+Task length (METR),Recent doubling time on a newer task set,3.6,months,2026-11-20,measured,"METR, Q4 2026 update",https://metr.org/blog/2026-11-20-q4-2026-capability-update/,2026-12-23,Wide uncertainty
+Remote Labor Index,Best score: Manus,2.5,% of 240 paid freelance projects,2025-10,measured,Scale RLI; history read by CellCog,https://cellcog.ai/blog/remote-labor-index-fable-5-2/,2026-12-23,Index described at https://scale.com/blog/rli
+Remote Labor Index,Best score: Claude Opus 4.5,3.75,% of 240 paid freelance projects,2026-01,measured,Scale RLI; history read by CellCog,https://cellcog.ai/blog/remote-labor-index-fable-5-2/,2026-12-23,Index described at https://scale.com/blog/rli
+Remote Labor Index,Best score: Claude Opus 4.6,4.17,% of 240 paid freelance projects,2026-03,measured,Scale RLI; history read by CellCog,https://cellcog.ai/blog/remote-labor-index-fable-5-2/,2026-12-23,Index described at https://scale.com/blog/rli
+Remote Labor Index,Best score: Claude Fable 5,15.83,% of 240 paid freelance projects,2026-07,measured,Scale RLI; history read by CellCog,https://cellcog.ai/blog/remote-labor-index-fable-5-2/,2026-12-23,Index described at https://scale.com/blog/rli
+Remote Labor Index,Best score: GPT-6 Astra,20.83,% of 240 paid freelance projects,2026-09,measured,Scale RLI; history read by CellCog,https://cellcog.ai/blog/remote-labor-index-fable-5-2/,2026-12-23,Index described at https://scale.com/blog/rli
+Remote Labor Index,Best score: Claude Opus 5.5,21.25,% of 240 paid freelance projects,2026-10,measured,Scale RLI; history read by CellCog,https://cellcog.ai/blog/remote-labor-index-fable-5-2/,2026-12-23,Index described at https://scale.com/blog/rli
+Remote Labor Index,Best score: Claude Fable 5.2,41.3,% of 240 paid freelance projects,2026-11,measured,Scale RLI; history read by CellCog,https://cellcog.ai/blog/remote-labor-index-fable-5-2/,2026-12-23,Index described at https://scale.com/blog/rli
+Model scores,Claude Fable 5.2: Artificial Analysis Intelligence Index,64.8,index points,2026-12-11,measured,Table printed by OpenAI,https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732,2026-12-23,Seen through a maker's own announcement
+Model scores,GPT-6.3 Astra: Artificial Analysis Intelligence Index,64.0,index points,2026-12-11,measured,Table printed by OpenAI,https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732,2026-12-23,Seen through a maker's own announcement
+Model scores,Gemini 4 Neon: Artificial Analysis Intelligence Index,61.5,index points,2026-12-11,measured,Table printed by OpenAI,https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732,2026-12-23,Seen through a maker's own announcement
+Model scores,Claude Opus 5.5: Artificial Analysis Intelligence Index,59.1,index points,2026-12-11,measured,Table printed by OpenAI,https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732,2026-12-23,Seen through a maker's own announcement
+Vendor test,GPT-5.2 matched or beat professionals on office deliverables,70.9,% of comparisons,2025-12,measured,"OpenAI, maker's own test",https://openai.com/index/introducing-gpt-5-2/,2026-12-23,One attempt at clearly described tasks
+India today,"Tech-industry workforce, including back-office services",59.5,lakh people,FY26,measured,Nasscom via Devdiscourse,https://www.devdiscourse.com/article/business/3815815-india-fy26-tech-revenues-seen-61-pc-up-at-usd-315-bn-jobs-also-grow-nasscom,2026-12-23,
+India today,Tech-industry net additions,1.35,lakh people,FY26,measured,Nasscom via Devdiscourse,https://www.devdiscourse.com/article/business/3815815-india-fy26-tech-revenues-seen-61-pc-up-at-usd-315-bn-jobs-also-grow-nasscom,2026-12-23,
+India today,Tech-industry revenue,315,USD billion,FY26,others' forecast or estimate,Nasscom Annual Strategic Review 2026 (estimate),https://www.devdiscourse.com/article/business/3815815-india-fy26-tech-revenues-seen-61-pc-up-at-usd-315-bn-jobs-also-grow-nasscom,2026-12-23,
+India today,Software services exports,221.4,USD billion,FY26,measured,RBI survey via The Tribune,https://www.tribuneindia.com/news/business/indias-software-services-exports-grow-8-2-to-usd-221-4-billion-in-fy26-rbi-data,2026-12-23,54.1% to the US
+India today,"Entry-level tech openings, change on a year earlier",-44,%,2026-06,measured,Xpheno via PeopleMatters,https://www.peoplematters.in/news/recruiting-and-onboarding/indias-tech-hiring-drops-to-28-month-low-as-active-openings-fall-to-93000-50047,2026-12-23,"Openings, not hires"
+India today,"Entry-level openings, projected change",15,%,2026-12,others' forecast or estimate,Xpheno via Trak.in,https://trak.in/stories/it-services-hiring-demand-jumps-88-in-india-tech-jobs-increase-29/,2026-12-23,
+India today,"All tech openings, projected change",29,%,2026-12,others' forecast or estimate,Xpheno via Trak.in,https://trak.in/stories/it-services-hiring-demand-jumps-88-in-india-tech-jobs-increase-29/,2026-12-23,
+India today,"IT and software hiring, change on a year earlier",-5,%,2026-10 to 2026-11,measured,Naukri index via Lapaas Voice,https://lapaasvoice.com/india-ai-ml-hiring-grows-20-in-october-november-2026,2026-12-23,
+India today,"Business-process hiring, change on a year earlier",7,%,2026-10 to 2026-11,measured,Naukri index via Lapaas Voice,https://lapaasvoice.com/india-ai-ml-hiring-grows-20-in-october-november-2026,2026-12-23,
+India today,TCS headcount change,-23460,people,FY26,measured,PeopleMatters,https://www.peoplematters.in/news/compensation-benefits/tcs-ceo-salary-jumps-to-indian-rupee28-crore-company-workforce-shrinks-by-over-23000-49779,2026-12-23,About -3.9%. Reasons for exits not shown
+India today,"Five largest IT firms, headcount change in the quarter",13918,people,2026-07 to 2026-09,measured,Free Press Journal,https://www.freepressjournal.in/business/indian-it-giants-add-14000-employees-in-q2,2026-12-23,
+India today,IT firms reporting lower hiring since adopting AI,65,% of 651 firms,survey 2025-11 to 2026-01,measured,"ICRIER survey, supported by OpenAI",https://icrier.org/pdf/AI-and-Jobs.pdf,2026-12-23,55% at entry level. No mass layoffs found
+India today,Indian tech workers who would change careers if it cost nothing,72,"% of 2,958 replies",2026-11,measured,Blind poll via Storm Media,https://world.storm.mg/articles/1186773,2026-12-23,"Self-selected; measures worry, not job loss"
+India today,"TCS exits under restructuring, company figure",6000,people (about),late 2025,claim,Outlook Business,https://www.outlookbusiness.com/corporate/tcs-cut-nearly-20000-jobs-in-q2-union-alleges-forced-resignations,2026-12-23,A union alleges far more forced exits; not independently checked
+India today,"IT campus placements, fall reported by some colleges",10 to 50,%,2026,claim,Daily AI Brief,https://dailyaibrief.com/news/india-it-hiring-engineering-graduates-ai-placements-drop-7c09ABHj,2026-12-23,Cause not proven to be AI
+Customer service,Support roles cut by Salesforce,4000,roles (about),2025-09,measured,The Register,https://www.theregister.com/2025/09/02/salesforce_4000_jobs_ai,2026-12-23,US company
+Customer service,Issues resolved by AI alone across the market,7 to 9,%,"read 2026-12, survey date not recorded",measured,Axis Intelligence compilation,https://axis-intelligence.com/ai-customer-service-statistics/,2026-12-23,Secondary compilation
+Market research,People working in research and insights in India,1.45,lakh,2024,measured,Research Live,https://www.research-live.com/article/news/indias-market-research-industry-valued-at-32bn/id/5134253,2026-12-23,
+Official data,Official unemployment rate,5.6,%,2025-06,measured,Government figure as quoted by Reuters,https://www.investing.com/news/economy-news/official-india-jobless-data-is-not-accurate-say-top-independent-economists-4148534,2026-12-23,
+Official data,Median estimate of 17 economists,10,%,2025-07,others' forecast or estimate,Reuters poll,https://www.investing.com/news/economy-news/official-india-jobless-data-is-not-accurate-say-top-independent-economists-4148534,2026-12-23,37 of 50 polled called the official rate inaccurate
+Official data,IMF grade for India's national accounts,C,grade (second lowest),2025-11,measured,Scroll,https://scroll.in/latest/1088861/scroll_in,2026-12-23,Before the 2026 change of base year
+Official data,Graduates under 25 who were unemployed,40,% (about),2023 data,measured,Azim Premji University study via The Wire,https://m.thewire.in/article/economy/nearly-40-of-indian-graduates-under-the-age-of-25-are-unemployed-azim-premji-report,2026-12-23,
+Money and farms,Money sent within India,2.4 to 4.6,lakh crore rupees,2024,others' forecast or estimate,"Researcher's estimate, The India Forum",https://www.theindiaforum.in/economy/what-size-indias-domestic-remittance-flows,2026-12-23,Built from older surveys; about 15% of households receive
+Money and farms,Onion: farmer share of the retail price,36,%,published 2024,measured,Reserve Bank of India study,https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58813,2026-12-23,
+Money and farms,Tomato: farmer share of the retail price,33,%,published 2024,measured,Reserve Bank of India study,https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58813,2026-12-23,
+Money and farms,Potato: farmer share of the retail price,37,%,published 2024,measured,Reserve Bank of India study,https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58813,2026-12-23,
+Money and farms,"Meat, fish, eggs: urban expenditure elasticity",1.26,elasticity,1999 data,measured,ICRIER working paper 184,https://www.icrier.org/pdf/WP_184.pdf,2026-12-23,Old data
+Money and farms,Milk: urban expenditure elasticity,1.15,elasticity,1999 data,measured,ICRIER working paper 184,https://www.icrier.org/pdf/WP_184.pdf,2026-12-23,Old data
+Money and farms,Sugar: urban expenditure elasticity,0.84,elasticity,1999 data,measured,ICRIER working paper 184,https://www.icrier.org/pdf/WP_184.pdf,2026-12-23,Old data
+Money and farms,Vegetables and fruit: urban expenditure elasticity,0.73,elasticity,1999 data,measured,ICRIER working paper 184,https://www.icrier.org/pdf/WP_184.pdf,2026-12-23,Old data
+Money and farms,Cereals: urban expenditure elasticity,0.09,elasticity,1999 data,measured,ICRIER working paper 184,https://www.icrier.org/pdf/WP_184.pdf,2026-12-23,Old data
+Economy,"GDP, nominal",346.36,lakh crore rupees,"FY26, released 2026-06-05",measured,MoSPI provisional estimate,https://mospi.gov.in/uploads/latestReleases/latest_release_1780655857536_5ac01869-ca4a-422d-b7a7-57b81da60932_Press_Note_on_GDP_Estimates_for_Q4_2025-26_and_PE_FY_2025-26_F.pdf,2026-12-23,
+Economy,Private consumption,196.51,lakh crore rupees,"FY26, released 2026-06-05",measured,MoSPI provisional estimate,https://mospi.gov.in/uploads/latestReleases/latest_release_1780655857536_5ac01869-ca4a-422d-b7a7-57b81da60932_Press_Note_on_GDP_Estimates_for_Q4_2025-26_and_PE_FY_2025-26_F.pdf,2026-12-23,
+Economy,Farming share of workers,46,%,Economic Survey (FY not recorded),measured,Economic Survey of India,https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap06.pdf,2026-12-23,Earns about a fifth of value added
+Pay,TCS median pay,8.4,lakh rupees a year,FY26,measured,"Worked out from the pay ratio, Trak.in",https://trak.in/stories/tcs-ceo-now-earning-333x-of-average-salary-of-tcs-employees/,2026-12-23,Derived figure
+Cities and states,Tech workers in Bengaluru,more than 10,lakh,"CBRE report, 2025 or 2026",measured,"CBRE, LinkedIn data",https://therealtytoday.com/news/market-insights/india-emerges-as-the-worlds-largest-ai-talent-hub-six-indian-cities-rank-among-13-global-markets-with-over-500000-tech-workers-each-cbre,2026-12-23,"Hyderabad, Pune, Chennai, Delhi-NCR, Mumbai: more than 5 lakh each"
+Cities and states,IT professionals in Bengaluru,26,lakh,2026-09,claim,"Chief Minister of Karnataka, via Urban Acres",https://urbanacres.in/bengaluru-it-professionals-outnumber-silicon-valley-says-cm/,2026-12-23,No definition or method given
+Cities and states,"Workers in business establishments, Bengaluru city area",15,lakh (about),2013 Economic Census,measured,OpenCity summary,https://opencity.in/what-the-last-economic-census-said-about-bengaluru/,2026-12-23,Too old to size IT today
+Cities and states,Karnataka: share of registered software exports,45,%,FY26,measured,Parliament figures via Deccan Chronicle and Trade Brains,https://www.deccanchronicle.com/southern-states/telangana/telangana-retains-third-place-in-stp-exports-but-gap-with-leaders-remains-wide-1979655,2026-12-23,Software Technology Park units only
+Cities and states,Maharashtra: share of registered software exports,21,%,FY26,measured,Parliament figures via Deccan Chronicle and Trade Brains,https://www.deccanchronicle.com/southern-states/telangana/telangana-retains-third-place-in-stp-exports-but-gap-with-leaders-remains-wide-1979655,2026-12-23,Software Technology Park units only
+Cities and states,Telangana: share of registered software exports,15,%,FY26,measured,Parliament figures via Deccan Chronicle and Trade Brains,https://www.deccanchronicle.com/southern-states/telangana/telangana-retains-third-place-in-stp-exports-but-gap-with-leaders-remains-wide-1979655,2026-12-23,Software Technology Park units only
+Cities and states,Tamil Nadu: share of registered software exports,8,%,FY26,measured,Parliament figures via Deccan Chronicle and Trade Brains,https://www.deccanchronicle.com/southern-states/telangana/telangana-retains-third-place-in-stp-exports-but-gap-with-leaders-remains-wide-1979655,2026-12-23,Software Technology Park units only
+Cities and states,All others: share of registered software exports,11,%,FY26,measured,Parliament figures via Deccan Chronicle and Trade Brains,https://www.deccanchronicle.com/southern-states/telangana/telangana-retains-third-place-in-stp-exports-but-gap-with-leaders-remains-wide-1979655,2026-12-23,Software Technology Park units only
+Industries,"Pune: home sales, change on a year earlier",-20.8,%,2026-04 to 2026-06,measured,Lapaas Voice,https://lapaasvoice.com/india-housing-sales-fall-6-1-as-tech-layoffs-hit-bengaluru-and-pune,2026-12-23,Layoffs were one reason among several
+Industries,"Bengaluru: home sales, change on a year earlier",-9.2,%,2026-04 to 2026-06,measured,Lapaas Voice,https://lapaasvoice.com/india-housing-sales-fall-6-1-as-tech-layoffs-hit-bengaluru-and-pune,2026-12-23,Layoffs were one reason among several
+Industries,"Hyderabad: home sales, change on a year earlier",14.6,%,2026-04 to 2026-06,measured,Lapaas Voice,https://lapaasvoice.com/india-housing-sales-fall-6-1-as-tech-layoffs-hit-bengaluru-and-pune,2026-12-23,Layoffs were one reason among several
+Industries,"Chennai: home sales, change on a year earlier",36,%,2026-04 to 2026-06,measured,Lapaas Voice,https://lapaasvoice.com/india-housing-sales-fall-6-1-as-tech-layoffs-hit-bengaluru-and-pune,2026-12-23,Layoffs were one reason among several
+Industries,Household debt,45.5,% of GDP,2025-09,measured,Business Standard column,https://www.business-standard.com/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html,2026-12-23,
+Industries,Gold demand,162,tonnes,2026-07 to 2026-09,measured,World Gold Council,https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q3-2026,2026-12-23,"Down 29% on the year, mainly on price"
+Industries,Wedding business expected over 25 days,7.5,lakh crore rupees,late 2026,others' forecast or estimate,Traders' body via Lapaas Voice,https://lapaasvoice.com/india-expects-52-lakh-weddings-in-25-days-generating-%E2%82%B97-5-lakh-crore-in-business,2026-12-23,
+Industries,Tractors sold,11.6,lakh,FY26,measured,Autocar Professional,https://www.autocarpro.in/feature/gst-cut-bumper-monsoon-fuel-record-tractor-sales-in-fy26-132126,2026-12-23,
+Other forecasts,"Tech services jobs in 2031, bad and good case",60 or 100,lakh,2025-10,others' forecast or estimate,NITI Aayog,https://niti.gov.in/sites/default/files/2025-10/Roadmap_for_Job_Creation_in_the_AI_Economy.pdf,2026-12-23,From 75 to 80 lakh in 2023
+Other forecasts,"Customer experience jobs in 2031, bad and good case",18 or 31,lakh,2025-10,others' forecast or estimate,NITI Aayog,https://niti.gov.in/sites/default/files/2025-10/Roadmap_for_Job_Creation_in_the_AI_Economy.pdf,2026-12-23,From 20 to 25 lakh in 2023
+Other forecasts,Non-farm jobs facing substitution,8 to 12,%,2026-08,others' forecast or estimate,"Goldman Sachs, as reported",https://www.remio.ai/post/goldman-sachs-says-india-faces-lower-ai-job-risks-but-services-remain-exposed,2026-12-23,
+Other forecasts,Indian jobs highly exposed to AI,26,% (about),about 2024,others' forecast or estimate,"IMF, as reported by Scroll",https://scroll.in/latest/1062152/artificial-intelligence-could-impact-40-of-jobs-globally-says-international-monetary-fund,2026-12-23,"Exposure, not loss"
+Our model,"Share of the 59.5 lakh jobs gone by 2027, central (range)",10 (3 to 15),%,set 2026-12-23,assumption,This project,,2026-12-23,Judgement. Low confidence
+Our model,"Old income replaced by new work, 2027, central",40,%,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,"Share of the 59.5 lakh jobs gone by 2028, central (range)",30 (15 to 40),%,set 2026-12-23,assumption,This project,,2026-12-23,Judgement. Low confidence
+Our model,"Old income replaced by new work, 2028, central",35,%,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,"Share of the 59.5 lakh jobs gone by 2031, central (range)",55 (30 to 70),%,set 2026-12-23,assumption,This project,,2026-12-23,Judgement. Low confidence
+Our model,"Old income replaced by new work, 2031, central",30,%,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Scenario slow: share gone by 2028 and 2031,5 and 10,%,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Scenario slow: old income replaced,60,%,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Scenario medium: share gone by 2028 and 2031,15 and 30,%,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Scenario medium: old income replaced,40,%,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Scenario fast: share gone by 2028 and 2031,40 and 70,%,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Scenario fast: old income replaced,25,%,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,"Pay band Rs 3 to 6 lakh: share of workers, gross pay used, take-home, spent with city businesses",35; 4.5; 88; 60,%; lakh rupees; %; %,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,"Pay band Rs 6 to 12 lakh: share of workers, gross pay used, take-home, spent with city businesses",35; 9; 90; 50,%; lakh rupees; %; %,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,"Pay band Rs 12 to 25 lakh: share of workers, gross pay used, take-home, spent with city businesses",20; 18; 82; 40,%; lakh rupees; %; %,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,"Pay band Rs 25 to 50 lakh: share of workers, gross pay used, take-home, spent with city businesses",8; 35; 72; 30,%; lakh rupees; %; %,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,"Pay band Rs above 50 lakh: share of workers, gross pay used, take-home, spent with city businesses",2; 65; 65; 25,%; lakh rupees; %; %,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Take-home pay sent to family elsewhere,5,%,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Spending multiplier,1.5,times,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Sales that support one city job,4,lakh rupees a year,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Sales that support one village job,2,lakh rupees a year,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Share of money sent home spent in the village or town,70,%,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Share of lost pay that was food,15,%,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Share of food spending that reaches farmers,one third,share,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,Projection start: task length in 2026-11,27,hours,set 2026-12-23,assumption,This project,,2026-12-23,
+Our model,"Projection doubling time: slow, middle, fast",6.5; 4.3; 3,months,set 2026-12-23,assumption,This project,,2026-12-23,
+Our results,2027: tech and back-office jobs gone,6 (2 to 9),lakh,computed 2026-12-23,our estimate,model.py,,2026-12-23,
+Our results,2027: city and village jobs losing support,7 (2 to 11),lakh,computed 2026-12-23,our estimate,model.py,,2026-12-23,
+Our results,2027: yearly spending and money sent home that stops,17 thousand (5 to 28 thousand),crore rupees,computed 2026-12-23,our estimate,model.py,,2026-12-23,
+Our results,2028: tech and back-office jobs gone,18 (9 to 24),lakh,computed 2026-12-23,our estimate,model.py,,2026-12-23,
+Our results,2028: city and village jobs losing support,22 (9 to 33),lakh,computed 2026-12-23,our estimate,model.py,,2026-12-23,
+Our results,2028: yearly spending and money sent home that stops,55 thousand (23 to 85 thousand),crore rupees,computed 2026-12-23,our estimate,model.py,,2026-12-23,
+Our results,2031: tech and back-office jobs gone,33 (18 to 42),lakh,computed 2026-12-23,our estimate,model.py,,2026-12-23,
+Our results,2031: city and village jobs losing support,43 (20 to 58),lakh,computed 2026-12-23,our estimate,model.py,,2026-12-23,
+Our results,2031: yearly spending and money sent home that stops,1.1 lakh (51 thousand to 1.5 lakh),crore rupees,computed 2026-12-23,our estimate,model.py,,2026-12-23,
